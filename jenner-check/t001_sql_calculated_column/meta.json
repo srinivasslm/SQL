@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_sql_calculated_column",
+  "source_file": "01 SQL basic queries.sas",
+  "source_blob_sha": "4f854abb9727f00680e75df44875586de01bea08",
+  "source_commit": "caacbea8bfb4cc95017de9a0d2a15eab1edecf00",
+  "notes": "Sections 2 (Calculating a Column) and 3 (Conditional Processing) from the file: a computed Tax column over Employee_Payroll, and a nested CASE expression deriving Level/Salary_Range bands over Staff. Original queried orion.Employee_Payroll / orion.Staff via an external course libname; substituted small inline mock tables with the same columns so the author's PROC SQL logic runs unmodified."
+}

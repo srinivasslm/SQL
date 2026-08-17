@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_macro_definition_params",
+  "source_file": "08 Macro definitions.sas",
+  "source_blob_sha": "fea705a5dea535db733fd1a769875302ec590967",
+  "source_commit": "caacbea8bfb4cc95017de9a0d2a15eab1edecf00",
+  "notes": "Section 7: two %MACRO definitions of CUSTOMER — first with a positional parameter, then redefined with a keyword parameter (type=Club) that has a default value, called with an override and with no argument to exercise the default. Original queried orion.customer_dim via an external course libname; substituted a small inline mock table with matching columns so the author's macro-parameter logic runs unmodified."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t008_symputx_macro",
+  "source_file": "09 Data Step and Sql Interface.sas",
+  "source_blob_sha": "8762ae740527049652e48e711426a58563b2994f",
+  "source_commit": "caacbea8bfb4cc95017de9a0d2a15eab1edecf00",
+  "notes": "Sections 1b/1c/1d: the %EMPORDERS macro runs a DATA _NULL_ step with CALL SYMPUTX to look up an employee's name, then feeds that macro variable into a dynamic TITLE on a PROC PRINT of their orders; called twice with different idnum= values. Original queried orion.orders / orion.employee_addresses via an external course libname; substituted small inline mock tables with matching columns so the author's macro + SYMPUTX logic runs unmodified."
+}

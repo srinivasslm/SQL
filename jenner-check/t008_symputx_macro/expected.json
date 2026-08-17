@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T13:52:00Z",
+  "_captured_run_id": "r_b867a9ccee174402977a64632797fdb8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote orion.employee_addresses (2 rows, 2 columns).",
+    "NOTE: Wrote orion.orders (3 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 4 variables",
+    "NOTE: PROC PRINT completed: 1 observations printed, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

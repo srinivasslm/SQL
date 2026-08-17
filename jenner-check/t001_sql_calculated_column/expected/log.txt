@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library ORION uses 1 concatenated paths.
+NOTE: DATA orion.Employee_Payroll
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote orion.Employee_Payroll (6 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA orion.Staff
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote orion.Staff (8 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table work.staff created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=work.staff
+
+NOTE: PROC PRINT completed: 8 observations printed, 4 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_sql_intersect_except",
+  "source_file": "05 SQL set operators.sas",
+  "source_blob_sha": "7ccdfe7a8e1ffc1addf4432a93e5c28d8ccffd28",
+  "source_commit": "caacbea8bfb4cc95017de9a0d2a15eab1edecf00",
+  "notes": "Sections 1 and 2: EXCEPT and INTERSECT set operators identifying rows present in one query but not another, and rows present in both. Original queried four Orion tables via an external course libname and used the CORR keyword (currently unsupported); substituted small inline mock tables and dropped CORR, keeping the author's EXCEPT/INTERSECT logic unmodified."
+}

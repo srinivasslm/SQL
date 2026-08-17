@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T13:40:00Z",
+  "_captured_run_id": "r_31c7401f5f9b49be8e97fba29340966f",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote orion.Employee_phones (4 rows, 1 columns).",
+    "NOTE: Wrote orion.Employee_Addresses (3 rows, 1 columns).",
+    "NOTE: Wrote orion.Order_fact (4 rows, 1 columns).",
+    "NOTE: Wrote orion.Customer (3 rows, 1 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

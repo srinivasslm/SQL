@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T13:45:00Z",
+  "_captured_run_id": "r_24349c1df30b4f7aae07bdbd2a1003e3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "SYMBOLGEN:  Macro variable TYPE resolves to Gold",
+    "SYMBOLGEN:  Macro variable TYPE resolves to Internet",
+    "NOTE: PROC PRINT completed: 2 observations printed, 3 variables",
+    "NOTE: PROC PRINT data=orion.Employee_dim"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
