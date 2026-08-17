@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T13:20:00Z",
+  "_captured_run_id": "r_91057a3292d54c68810bceae944d3854",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote orion.Employee_Payroll (6 rows, 4 columns).",
+    "NOTE: Wrote orion.Staff (8 rows, 3 columns).",
+    "NOTE: Table work.staff created.",
+    "NOTE: PROC PRINT data=work.staff"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

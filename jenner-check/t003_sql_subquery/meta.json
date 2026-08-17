@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_sql_subquery",
+  "source_file": "03 SQL sub queries.sas",
+  "source_blob_sha": "61a9fed08672a4ebcd680ba34c5645f9690fa840",
+  "source_commit": "caacbea8bfb4cc95017de9a0d2a15eab1edecf00",
+  "notes": "Problems 1a/1b: a correlated subquery in HAVING comparing each employee's average order Quantity against the company-wide average from the same table. Original queried orion.Order_Fact via an external course libname; substituted a small inline mock table with the same columns so the author's PROC SQL subquery runs unmodified."
+}

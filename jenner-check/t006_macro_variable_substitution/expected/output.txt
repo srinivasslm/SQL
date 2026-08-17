@@ -1,0 +1,19 @@
+                                                     Gold Customers
+
+  Obs  Customer_Name  Customer_Gender  Customer_Age
+    1  Alice_Nguyen   F                          34
+    3  Carla_Reyes    F                          29
+
+                                                   Internet Customers
+
+  Obs  Customer_Name  Customer_Gender  Customer_Age
+    2  Ben_Okafor     M                          41
+    5  Elin_Torres    F                          38
+
+                                    Listing of All Employees From orion.Employee_Dim
+
+Employee_ID  Employee_Name  Employee_Country
+     120701  Nadia_Petrov   RU
+     120702  Owen_Baxter    US
+     120703  Priya_Desai    IN
+

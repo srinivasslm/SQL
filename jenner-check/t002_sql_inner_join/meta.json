@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sql_inner_join",
+  "source_file": "04 SQL joins.sas",
+  "source_blob_sha": "837dfc1d5d6364a468d71a42774cf79f9c35295e",
+  "source_commit": "caacbea8bfb4cc95017de9a0d2a15eab1edecf00",
+  "notes": "Section 1 (Inner Joins): joins Employee_Payroll to Employee_Addresses on Employee_ID and derives Years-of-Service via date arithmetic, filtering on the calculated column. Original queried via an external course libname; substituted small inline mock tables with the same columns so the author's PROC SQL join runs unmodified."
+}

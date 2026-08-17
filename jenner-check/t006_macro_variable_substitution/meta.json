@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_macro_variable_substitution",
+  "source_file": "07 Macro variables.sas",
+  "source_blob_sha": "7b1023e1e88e2b835c8b8e6b7d0ca17569211003",
+  "source_commit": "caacbea8bfb4cc95017de9a0d2a15eab1edecf00",
+  "notes": "Sections 5bcde (character substitution of a %LET macro variable into a WHERE/TITLE) and 9 (macro variable references with period delimiters, e.g. &VAR._Name, &DSN._dim) from the file. Original queried orion.customer_dim / orion.organization_dim via an external course libname; substituted small inline mock tables with matching columns so the author's macro-variable substitution logic runs unmodified."
+}

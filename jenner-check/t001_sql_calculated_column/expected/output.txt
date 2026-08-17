@@ -1,0 +1,20 @@
+Employee_ID  Employee_Gender  Marital_Status  Salary               Tax
+-----------  ---------------  --------------  ------  ----------------
+     120102  M                S                45200  15066.6666666667
+     120103  F                M                62500  20833.3333333333
+     120104  M                M                78900             26300
+     120105  F                S                39800  13266.6666666667
+     120106  M                M                91200             30400
+     120107  F                S                55000  18333.3333333333
+
+  Obs  Employee_ID  Salary      Level  Salary_Range
+-----  -----------  ------  ---------  ------------
+    1       120201   48000  Manager    Low
+    2       120202   60000  Manager    Medium
+    3       120203   85000  Manager    High
+    4       120204  100000  Director   Low
+    5       120205  120000  Director   Medium
+    6       120206  150000  Director   High
+    7       120207  260000  Executive  Medium
+    8       120208  320000  Executive  High
+

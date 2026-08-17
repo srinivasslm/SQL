@@ -1,0 +1,11 @@
+                                       Orders Received by Employee Miller_Anthony
+
+Order_ID  Order_Type  Order_Date  Delivery_Date
+    5001  Retail       01JAN2007      05JAN2007
+    5002  Internet     03FEB2007      08FEB2007
+
+                                          Orders Received by Employee Chen_Wei
+
+Order_ID  Order_Type  Order_Date  Delivery_Date
+    5003  Retail       12MAR2007      15MAR2007
+

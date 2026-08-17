@@ -1,0 +1,21 @@
+                                                     Gold Customers
+
+  Obs  Customer_Name  Customer_Gender  Customer_Age
+    1  Alice_Nguyen   F                          34
+
+                                                   Catalog Customers
+
+  Obs  Customer_Name  Customer_Gender  Customer_Age
+    3  Carla_Reyes    F                          29
+
+                                                   Internet Customers
+
+  Obs  Customer_Name  Customer_Gender  Customer_Age
+    2  Ben_Okafor     M                          41
+    5  Elin_Torres    F                          38
+
+                                                     Club Customers
+
+  Obs  Customer_Name  Customer_Gender  Customer_Age
+    4  Devan_Cole     M                          55
+

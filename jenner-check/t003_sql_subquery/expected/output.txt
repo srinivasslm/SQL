@@ -1,0 +1,8 @@
+MeanQuantity
+------------
+4.7777777778
+                  Employees whose Average Quantity Items Sold Exceeds the Company's Average Items Sold
+
+Employee_ID  MeanQuantity
+-----------  ------------
+     120403          9.00

@@ -1,0 +1,6 @@
+                                      Employees With More Than 30 Years of Service
+                                                 As of December 31,2007
+
+Employee Name    Year of Service
+---------------  ---------------
+Ahmed Al-Khaled               37
